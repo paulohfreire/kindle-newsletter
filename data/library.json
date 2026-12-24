@@ -370,6 +370,7 @@
  "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
+  "sent": "2026-12-24",
   "source": "Modal",
   "summary": "We're making Role-Based Access Control (RBAC), Audit Logs, Single Sign-On (SSO), and System for Cross-Domain Identity Management (SCIM) available to Modal users.",
   "title": "Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces",
@@ -682,6 +683,7 @@
  "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
+  "sent": "2026-12-24",
   "source": "Replit",
   "summary": "AI can now find and fix flaws at machine speed. Digital-twin wargaming can give America’s water systems and community banks back their home-field advantage.",
   "title": "Home-Field Advantage in Cyber Defense",
@@ -842,6 +844,7 @@
  "https://vercel.com/blog/how-we-built-vercel-racing-club": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
+  "sent": "2026-12-24",
   "source": "Vercel",
   "summary": "How we built Vercel Racing Club, a game where models train drivers and race against each other, or you. It runs end-to-end on Vercel, using Vercel Sandbox, Vercel Workflows, AI Gateway, and more.",
   "title": "How we built Vercel Racing Club",
@@ -1098,6 +1101,7 @@
  "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
+  "sent": "2026-12-24",
   "source": "LangChain",
   "summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
   "title": "Everything You Need to Take an Agent to Production",
