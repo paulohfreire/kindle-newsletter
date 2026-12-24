@@ -26,8 +26,11 @@ ARTICLE = f"""<!doctype html><html><head><title>Scaling &amp; agents | Blog</tit
 <meta property="article:published_time" content="2026-01-10T00:00:00Z">
 <style>.gone{{display:none}} .banner{{position:fixed;bottom:0}}</style></head><body>
 <nav><a href="/blog">Site menu</a></nav><div class="banner"><p>Accept cookies</p></div>
-<main><article><h1>Scaling &amp; agents</h1>{PROSE}
-<div><span>Loose <b>div</b> text</span></div><p class="gone">Hidden words</p>
+<main><article><p>Blog</p><p>By Ada</p><h1>Scaling &amp; agents, in full</h1><p>10 Jan</p>{PROSE}
+<div><span>Loose <b>div</b> text</span></div><dl><dt>Term</dt><dd>Meaning</dd></dl>
+<p><span><figure><figcaption>Early caption</figcaption><img src="/photo.png"></figure></span></p>
+<div><img src="/photo.png"><figcaption>Stray caption</figcaption></div><ul><p>Odd item</p><li>Item</li></ul>
+<p class="gone">Hidden words</p>
 <h2>Design</h2>{PROSE}
 <figure><img src="/photo.png" alt="A photo"><figcaption>Photo caption</figcaption></figure>
 <svg width="16" height="16"><circle r="8"/></svg>
@@ -84,9 +87,10 @@ def test_blog_to_valid_epub(site, tmp_path):
 
     assert len(article.images) == 2  # the photo and the chart, not the small icon
     for text in ("Photo caption", "Design", "Loose", "Linked block", "42",
-                 "def f():\n    return 1 &lt; 2"):
+                 "def f():\n    return 1 &lt; 2", "Meaning", "Early caption", "Stray caption",
+                 "Odd item"):
         assert text in article.html
-    for text in ("Site menu", "Accept cookies", "Hidden words", "Footer words",
+    for text in ("Site menu", "By Ada", "10 Jan", "in full", "Accept cookies", "Hidden words", "Footer words",
                  "Related posts", "teaser", "<h1"):
         assert text not in article.html
 

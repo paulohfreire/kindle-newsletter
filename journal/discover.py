@@ -53,13 +53,13 @@ def page_links(source: dict, page=None) -> list[str]:
         response = get(source["page"])
         # Relative links resolve against the address reached after redirects.
         base, html = response.url, response.content
-    host = urlsplit(base).netloc
+    host = urlsplit(base).netloc.removeprefix("www.")
     index = clean_url(base)
     links = []
     for a in BeautifulSoup(html, "lxml").select("a[href]"):
         url = clean_url(urljoin(base, a["href"]))
         parts = urlsplit(url)
-        if parts.netloc == host and url != index and re.fullmatch(source["links"], parts.path):
+        if parts.netloc.removeprefix("www.") == host and url != index and re.fullmatch(source["links"], parts.path):
             links.append(url)
     return links
 
@@ -91,6 +91,9 @@ def update(library: dict, sources: list[dict], today: date, page=None) -> list[s
         links = list(dict.fromkeys(links))[:LINKS_PER_SOURCE]
         if not links:
             problems.append(f"{name}: no article links found")
+            if page and "page" in source:
+                hrefs = [a.get("href", "") for a in BeautifulSoup(page.content(), "lxml").select("a")]
+                print(f"{name}: page {page.url} titled {page.title()!r} links to {hrefs[:40]}")
         failed = []
         new = [url for url in links if url not in library]
         with ThreadPoolExecutor(4) as pool:

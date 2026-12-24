@@ -76,7 +76,9 @@ def collect(browser, ranked: list[dict], settings: dict, library: dict) -> list:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--dry-run", action="store_true", help="build only; send and record nothing")
-    dry_run = parser.parse_args().dry_run
+    parser.add_argument("--articles", type=int, help="articles to include, whatever their length")
+    options = parser.parse_args()
+    dry_run = options.dry_run
 
     if not dry_run and (missing := send.missing_settings()):
         print(f"::error::Missing settings: {', '.join(missing)}. See the README.")
@@ -84,6 +86,8 @@ def main() -> int:
 
     config = yaml.safe_load((ROOT / "sources.yml").read_text())
     settings, sources = config["journal"], config["sources"]
+    if options.articles:
+        settings |= {"articles": options.articles, "max_words": 10**9}
     today = datetime.now(ZoneInfo(settings["timezone"])).date()
 
     library = discover.load_library(LIBRARY)

@@ -33,7 +33,7 @@ jobs:
           - name: tests
             run: python -m pytest -q
           - name: live dry run
-            run: python -m journal --dry-run && python -m epubcheck out/*.epub
+            run: python -m journal --dry-run --articles 10 && python -m epubcheck out/*.epub
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@v5

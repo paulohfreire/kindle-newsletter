@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 from PIL import Image
 
 MAX_IMAGE = (1400, 1800)
+MAX_IMAGES = 80  # per article
 DROP = (
     "script style noscript template nav footer form button input select textarea "
     "iframe object dialog aside link meta"
@@ -31,7 +32,7 @@ BLOCKS = {
 }
 # Text that marks the end of an article when it is a heading.
 ENDINGS = re.compile(
-    r"(related (posts|articles|content|reading)|read (more|next)|more (posts|articles|from .*)|"
+    r"(more|related (posts|articles|content|reading)|read (more|next)|more (posts|articles|from .*)|"
     r"keep reading|(subscribe|sign up)\b.*|share this.*|recent posts|you might also like|"
     r"get the .* newsletter|want to learn more\??)", re.I)
 
@@ -121,6 +122,14 @@ def sanitize(html: str, title: str, url: str) -> tuple[str, int]:
         formula.replace_with(tex.get_text() if tex else formula.get_text(" "))
 
     body = find_body(soup)
+    titles = body.find_all("h1")
+    if len(titles) == 1:
+        before = titles[0].find_all_previous(string=True)
+        if sum(len(s.strip()) for s in before if body in s.parents) < 400:
+            for text in before:
+                if body in text.parents:
+                    text.extract()
+            titles[0].decompose()
     for heading in body.find_all(["h1", "h2", "h3", "h4"]):
         if same_text(heading.get_text(), title):
             heading.decompose()
@@ -180,13 +189,8 @@ def sanitize(html: str, title: str, url: str) -> tuple[str, int]:
         if tag.name not in ("img", "br", "hr", "td", "th") and not tag.get_text(strip=True) and not tag.find("img"):
             tag.decompose()
 
-    # XHTML does not allow blocks inside these.
-    for tag in body.select("p > figure, p > p, p > ul, p > ol, p > pre, p > table, p > blockquote, p > hr"):
-        if tag.parent and tag.parent.name == "p":
-            tag.parent.unwrap()
-    for tag in body.select("h2 p, h3 p, h4 p, h5 p, h6 p, a p, a figure, a h2, a h3, a h4, em p, strong p"):
-        if tag.name:
-            tag.unwrap()
+    fix_nesting(body, soup)
+    trim_opening(body)
 
     # Loose text and inline runs directly in the article become paragraphs.
     run: list = []
@@ -207,6 +211,70 @@ def sanitize(html: str, title: str, url: str) -> tuple[str, int]:
         for n in body.contents
     )
     return markup, len(body.get_text(" ").split())
+
+
+def fix_nesting(body: Tag, soup: BeautifulSoup) -> None:
+    """Repair structures that browsers accept but EPUB does not."""
+    for tag in body.find_all(["dt", "dd", "dl"]):
+        if tag.name == "dt":
+            tag.wrap(soup.new_tag("p"))
+            tag.name = "strong"
+        elif tag.name == "dd":
+            tag.name = "p"
+        else:
+            tag.unwrap()
+    parents = {
+        "li": ("ul", "ol"), "tr": ("table", "thead", "tbody"), "td": ("tr",), "th": ("tr",),
+        "thead": ("table",), "tbody": ("table",), "figcaption": ("figure",),
+    }
+    for tag in body.find_all(list(parents)):
+        if tag.parent.name not in parents[tag.name]:
+            tag.name, tag.attrs = "p", {}
+    for group in body.find_all(["ul", "ol"]):
+        for child in list(group.children):
+            if isinstance(child, Tag) and child.name != "li" or str(child).strip() and not isinstance(child, Tag):
+                child.wrap(soup.new_tag("li"))
+    for group in body.find_all(["table", "thead", "tbody", "tr"]):
+        for child in list(group.children):
+            if not isinstance(child, Tag):
+                child.extract()
+            elif child.name not in ("thead", "tbody", "tr", "td", "th"):
+                child.decompose()
+    for figure in body.find_all("figure"):
+        first, *others = figure.find_all("figcaption", recursive=False) or [None]
+        for caption in others:
+            caption.name = "p"
+        if first:
+            figure.append(first.extract())  # must be the first or last child
+    for link in body.select("a a"):
+        link.unwrap()
+
+    inline = ["a", "em", "strong", "i", "b", "code", "sub", "sup"]
+    blocks = list(BLOCKS | {"li", "figcaption"})
+    for tag in body.find_all(inline):
+        if tag.find(blocks):
+            tag.unwrap()
+    for heading in body.find_all(["h2", "h3", "h4", "h5", "h6"]):
+        for block in heading.find_all(blocks):
+            block.unwrap()
+    for paragraph in reversed(body.find_all("p")):
+        if paragraph.find(blocks):
+            paragraph.unwrap()
+
+
+def trim_opening(body: Tag) -> None:
+    """Drop the bylines, dates and labels that sit above the first sentence."""
+    for node in list(body.children):
+        if not isinstance(node, Tag):
+            if str(node).strip():
+                break
+        elif node.name in ("p", "ul") and not node.find("img"):
+            text = node.get_text(" ", strip=True)
+            if len(text) > 80 or text.endswith((".", "!", "?", ":")):
+                break
+            node.decompose()
+        elif node.name not in ("figure", "hr"):
+            break
 
 
 def extract(page, entry: dict) -> Article:
@@ -239,8 +307,10 @@ def extract(page, entry: dict) -> Article:
         src = image["src"]
         try:
             if src not in names:
+                if len(article.images) >= MAX_IMAGES:
+                    raise RuntimeError("too many images")
                 if src.startswith("shot:"):
-                    data = page.locator(f'[data-j-shot="{src[5:]}"]').screenshot(timeout=10_000)
+                    data = page.locator(f'[data-j-shot="{src[5:]}"]').screenshot(timeout=4_000)
                 else:
                     reply = page.context.request.get(src, timeout=30_000)
                     if not reply.ok:
