@@ -1,0 +1,53 @@
+# What goes into the journal. Edit freely.
+#
+# A source needs a name and one of:
+#   feed: URL of an RSS or Atom feed
+#   page: URL of a blog index, plus `links`, a regular expression that the
+#         path of an article link must match in full
+#
+# Optional: `category` keeps only feed entries with that category.
+
+journal:
+  title: The Engineering Journal
+  language: en
+  timezone: America/Sao_Paulo
+  articles: 4            # most articles in one issue
+  max_words: 16000       # stop adding articles past this length
+  min_words: 500         # skip short announcements
+  max_age_days: 120      # quiet days are filled from unsent posts this recent
+  interests: >
+    AI and software engineering. Prefer deep technical posts: how systems were
+    built, agents, coding tools, evals, inference, infrastructure, lessons
+    learned. Avoid product announcements, funding news, customer stories,
+    policy statements and marketing.
+
+sources:
+  - name: Anthropic Engineering
+    page: https://www.anthropic.com/engineering
+    links: /engineering/[\w-]+
+  - name: OpenAI
+    feed: https://openai.com/news/rss.xml
+    category: Engineering
+  - name: OpenAI Developers
+    page: https://developers.openai.com/blog
+    links: /blog/[\w-]+
+  - name: Cursor
+    page: https://cursor.com/blog
+    links: /blog/[\w-]+
+  - name: Cognition
+    page: https://cognition.ai/blog
+    links: /blog/[\w-]+
+  - name: LangChain
+    page: https://blog.langchain.com
+    links: /[\w-]+
+  - name: Vercel
+    feed: https://vercel.com/atom
+  - name: Modal
+    page: https://modal.com/blog
+    links: /blog/[\w-]+
+  - name: Replit
+    page: https://blog.replit.com
+    links: /[\w-]+
+  - name: Sourcegraph
+    page: https://sourcegraph.com/blog
+    links: /blog/[\w-]+
