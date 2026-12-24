@@ -24,7 +24,7 @@ journal:
 sources:
   - name: Anthropic Engineering
     page: https://www.anthropic.com/engineering
-    links: /engineering/[\w-]+
+    links: /(engineering|research)/[\w-]+
   - name: OpenAI
     feed: https://openai.com/news/rss.xml
     category: Engineering

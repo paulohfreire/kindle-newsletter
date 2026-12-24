@@ -12,6 +12,8 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 from PIL import Image
 
+from .discover import get
+
 MAX_IMAGE = (1400, 1800)
 MAX_IMAGES = 80  # per article
 DROP = (
@@ -133,8 +135,11 @@ def sanitize(html: str, title: str, url: str) -> tuple[str, int]:
     for heading in body.find_all(["h1", "h2", "h3", "h4"]):
         if same_text(heading.get_text(), title):
             heading.decompose()
-        elif heading.name == "h1":
+            continue
+        if heading.name == "h1":
             heading.name = "h2"
+        for text in heading.find_all(string=re.compile(r"^\s*#\s*$|^#(?=[A-Z])|#$")):
+            text.replace_with(text.strip().strip("#"))  # permalink marks
 
     # Drop everything after a "Related posts" style heading in the last part.
     headings = body.find_all(["h2", "h3", "h4"])
@@ -281,6 +286,12 @@ def extract(page, entry: dict) -> Article:
     """Read one article with a Playwright page."""
     url = entry["url"]
     response = page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+    if response is not None and response.status == 403:
+        # Some sites serve plain requests but not automated browsers. Lay out
+        # the page they do serve.
+        html = get(url).text
+        page.route(url, lambda route: route.fulfill(body=html, content_type="text/html; charset=utf-8"))
+        response = page.goto(url, wait_until="domcontentloaded", timeout=60_000)
     if response is None or not response.ok:
         raise RuntimeError(f"HTTP {response.status if response else 'no response'}")
     # Scroll through the page so that late images and charts load.
@@ -303,12 +314,15 @@ def extract(page, entry: dict) -> Article:
         reason=entry.get("reason", ""), byline=author if len(author) < 80 else "", words=words)
     soup = BeautifulSoup(html, "html.parser")
     names: dict[str, str] = {}
-    for image in soup.find_all("img"):
+    pictures = soup.find_all("img")
+    if len(pictures) > MAX_IMAGES:
+        print(f"  {url}: keeping the first {MAX_IMAGES} of {len(pictures)} images")
+        for image in pictures[MAX_IMAGES:]:
+            image.decompose()
+    for image in pictures[:MAX_IMAGES]:
         src = image["src"]
         try:
             if src not in names:
-                if len(article.images) >= MAX_IMAGES:
-                    raise RuntimeError("too many images")
                 if src.startswith("shot:"):
                     data = page.locator(f'[data-j-shot="{src[5:]}"]').screenshot(timeout=4_000)
                 else:

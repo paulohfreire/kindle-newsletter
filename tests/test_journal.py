@@ -31,7 +31,7 @@ ARTICLE = f"""<!doctype html><html><head><title>Scaling &amp; agents | Blog</tit
 <p><span><figure><figcaption>Early caption</figcaption><img src="/photo.png"></figure></span></p>
 <div><img src="/photo.png"><figcaption>Stray caption</figcaption></div><ul><p>Odd item</p><li>Item</li></ul>
 <p class="gone">Hidden words</p>
-<h2>Design</h2>{PROSE}
+<h2>Design<a href="#design">#</a></h2>{PROSE}
 <figure><img src="/photo.png" alt="A photo"><figcaption>Photo caption</figcaption></figure>
 <svg width="16" height="16"><circle r="8"/></svg>
 <div><svg width="400" height="200" aria-label="Chart"><rect width="400" height="200" fill="teal"/></svg></div>
@@ -43,6 +43,8 @@ ARTICLE = f"""<!doctype html><html><head><title>Scaling &amp; agents | Blog</tit
 
 
 class Blog(http.server.BaseHTTPRequestHandler):
+    blocks_browsers = False
+
     def do_GET(self):
         body, kind = b"", "text/html; charset=utf-8"
         if self.path == "/blog":
@@ -53,7 +55,11 @@ class Blog(http.server.BaseHTTPRequestHandler):
             out = io.BytesIO()
             Image.new("RGBA", (600, 300), (200, 30, 30, 128)).save(out, "PNG")
             body, kind = out.getvalue(), "image/png"
-        self.send_response(200 if body else 404)
+        if self.path == "/blog/one" and "sec-fetch-mode" in self.headers and self.blocks_browsers:
+            body = b"Access denied"
+            self.send_response(403)
+        else:
+            self.send_response(200 if body else 404)
         self.send_header("Content-Type", kind)
         self.end_headers()
         self.wfile.write(body)
@@ -86,7 +92,7 @@ def test_blog_to_valid_epub(site, tmp_path):
         browser.close()
 
     assert len(article.images) == 2  # the photo and the chart, not the small icon
-    for text in ("Photo caption", "Design", "Loose", "Linked block", "42",
+    for text in ("Photo caption", "<h2>Design</h2>", "Loose", "Linked block", "42",
                  "def f():\n    return 1 &lt; 2", "Meaning", "Early caption", "Stray caption",
                  "Odd item"):
         assert text in article.html
@@ -99,6 +105,16 @@ def test_blog_to_valid_epub(site, tmp_path):
     result = EpubCheck(str(path))
     assert result.valid, result.messages
     assert zipfile.ZipFile(path).namelist()[0] == "mimetype"
+
+
+def test_page_that_refuses_browsers_is_still_read(site, monkeypatch):
+    monkeypatch.setattr(Blog, "blocks_browsers", True)
+    entry = {"url": f"{site}/blog/one", "title": "T", "source": "Blog", "published": "2026-01-10"}
+    with sync_playwright() as playwright:
+        browser = launch(playwright)
+        article = extract(browser.new_page(), entry)
+        browser.close()
+    assert article.words > 100 and len(article.images) >= 2
 
 
 def test_unreachable_blog_is_reported_not_fatal(site):
