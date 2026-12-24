@@ -2,6 +2,7 @@
 
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
@@ -91,15 +92,14 @@ def update(library: dict, sources: list[dict], today: date, page=None) -> list[s
         if not links:
             problems.append(f"{name}: no article links found")
         failed = []
-        for url in links:
-            if url in library:
-                continue
-            try:
-                entry = describe(url)
-            except Exception as error:
-                failed.append(error)
-                continue
-            library[url] = entry | {"source": name, "seen": today.isoformat()}
+        new = [url for url in links if url not in library]
+        with ThreadPoolExecutor(4) as pool:
+            jobs = {url: pool.submit(describe, url) for url in new}
+        for url, job in jobs.items():
+            if job.exception():
+                failed.append(job.exception())
+            else:
+                library[url] = job.result() | {"source": name, "seen": today.isoformat()}
         if failed:
             problems.append(f"{name}: {len(failed)} posts could not be read ({failed[0]})")
         print(f"{name}: {len(links)} links, {len(failed)} failed")

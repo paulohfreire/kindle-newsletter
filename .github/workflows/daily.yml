@@ -20,7 +20,33 @@ permissions:
 concurrency: journal
 
 jobs:
+  check:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: tests
+            run: python -m pytest -q
+          - name: live dry run
+            run: python -m journal --dry-run && python -m epubcheck out/*.epub
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -q -r requirements-dev.txt
+      - run: ${{ matrix.run }}
+
   journal:
+    if: github.event_name != 'push'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -31,16 +57,7 @@ jobs:
           cache: pip
           cache-dependency-path: requirements*.txt
 
-      - name: Test
-        if: github.event_name == 'push'
-        run: |
-          pip install -q -r requirements-dev.txt
-          python -m pytest -q
-          python -m journal --dry-run
-          python -m epubcheck out/*.epub
-
       - name: Build and send
-        if: github.event_name != 'push'
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -52,7 +69,7 @@ jobs:
 
       # The journal itself is never uploaded: it holds other people's articles.
       - name: Remember what was sent
-        if: github.event_name != 'push' && !inputs.dry_run
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
