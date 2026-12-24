@@ -42,14 +42,20 @@ def feed_links(source: dict) -> list[str]:
     return [clean_url(e.link) for e in entries if e.get("link")]
 
 
-def page_links(source: dict) -> list[str]:
-    response = get(source["page"])
-    # Relative links resolve against the address reached after redirects.
-    base = response.url
+def page_links(source: dict, page=None) -> list[str]:
+    """Article links on a blog index, read plainly or, given a page, in the browser."""
+    if page:
+        page.goto(source["page"], wait_until="load", timeout=60_000)
+        page.wait_for_timeout(3000)
+        base, html = page.url, page.content()
+    else:
+        response = get(source["page"])
+        # Relative links resolve against the address reached after redirects.
+        base, html = response.url, response.content
     host = urlsplit(base).netloc
     index = clean_url(base)
     links = []
-    for a in BeautifulSoup(response.content, "lxml").select("a[href]"):
+    for a in BeautifulSoup(html, "lxml").select("a[href]"):
         url = clean_url(urljoin(base, a["href"]))
         parts = urlsplit(url)
         if parts.netloc == host and url != index and re.fullmatch(source["links"], parts.path):
@@ -69,13 +75,15 @@ def describe(url: str) -> dict:
     }
 
 
-def update(library: dict, sources: list[dict], today: date) -> list[str]:
+def update(library: dict, sources: list[dict], today: date, page=None) -> list[str]:
     """Add unseen posts to the library. Returns a line for each problem."""
     problems = []
     for source in sources:
         name = source["name"]
         try:
             links = feed_links(source) if "feed" in source else page_links(source)
+            if not links and page and "page" in source:
+                links = page_links(source, page)  # the index may be drawn by scripts
         except Exception as error:
             problems.append(f"{name}: could not read the blog ({error})")
             continue

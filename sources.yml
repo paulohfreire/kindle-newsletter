@@ -38,16 +38,16 @@ sources:
     page: https://cognition.ai/blog
     links: /blog/[\w-]+
   - name: LangChain
-    page: https://blog.langchain.com
-    links: /[\w-]+
+    page: https://www.langchain.com/blog
+    links: /blog/[\w-]+
   - name: Vercel
     feed: https://vercel.com/atom
   - name: Modal
     page: https://modal.com/blog
     links: /blog/[\w-]+
   - name: Replit
-    page: https://blog.replit.com
-    links: /[\w-]+
+    page: https://replit.com/blog
+    links: /blog/[\w-]+
   - name: Sourcegraph
     page: https://sourcegraph.com/blog
     links: /blog/[\w-]+

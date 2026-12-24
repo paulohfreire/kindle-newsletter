@@ -12,6 +12,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import yaml
+from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 from . import discover, epub, pick, send
@@ -28,6 +29,21 @@ def launch(playwright):
     return playwright.chromium.launch(**({"executable_path": path} if path else {"channel": "chrome"}))
 
 
+def open_page(browser):
+    return browser.new_page(
+        viewport={"width": 1100, "height": 1400}, device_scale_factor=1.5,
+        user_agent=discover.HEADERS["User-Agent"])
+
+
+def outline(article) -> None:
+    """Print enough of an article to see whether it was read properly."""
+    soup = BeautifulSoup(article.html, "html.parser")
+    text = " ".join(soup.get_text(" ").split())
+    print(f"  {article.title}\n    starts: {text[:160]}\n    ends: {text[-160:]}")
+    for heading in soup.find_all(["h2", "h3"]):
+        print(f"    {heading.name} {' '.join(heading.get_text().split())[:80]}")
+
+
 def collect(browser, ranked: list[dict], settings: dict, library: dict) -> list:
     articles, words = [], 0
     for entry in ranked:
@@ -35,7 +51,7 @@ def collect(browser, ranked: list[dict], settings: dict, library: dict) -> list:
             break
         if articles and words + entry["words"] > settings["max_words"]:
             continue
-        page = browser.new_page(viewport={"width": 1100, "height": 1400}, device_scale_factor=1.5)
+        page = open_page(browser)
         try:
             article = extract(page, entry)
             if article.words < settings["min_words"]:
@@ -71,14 +87,13 @@ def main() -> int:
     today = datetime.now(ZoneInfo(settings["timezone"])).date()
 
     library = discover.load_library(LIBRARY)
-    for problem in discover.update(library, sources, today):
-        print(f"::warning::{problem}")
-    found = discover.candidates(library, settings, {s["name"] for s in sources}, today)
-    print(f"{len(found)} unsent articles to choose from")
-    ranked = pick.rank(found, settings)
-
     with sync_playwright() as playwright:
         browser = launch(playwright)
+        for problem in discover.update(library, sources, today, open_page(browser)):
+            print(f"::warning::{problem}")
+        found = discover.candidates(library, settings, {s["name"] for s in sources}, today)
+        print(f"{len(found)} unsent articles to choose from")
+        ranked = pick.rank(found, settings)
         articles = collect(browser, ranked, settings, library)
         if articles:
             cover = epub.draw_cover(browser.new_page(), settings["title"], today, articles)
@@ -96,6 +111,8 @@ def main() -> int:
         print(f"Built {len(articles)} articles, {path.stat().st_size / 1e6:.1f} MB")
 
     if dry_run:
+        for article in articles:
+            outline(article)
         return 0 if articles else 1
     if articles:
         send.send(path)
