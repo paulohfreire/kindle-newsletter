@@ -1,0 +1,1206 @@
+{
+ "https://cognition.com/blog/1b-run-rate": {
+  "date": "2026-09-25",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "A milestone that belongs to our customers.",
+  "title": "Cognition Crosses $1B in Annualized Revenue Run Rate",
+  "words": 139
+ },
+ "https://cognition.com/blog/american-forge-fellowship": {
+  "date": "2026-10-16",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "National Design Studio and Cognition are looking for engineers to help modernize America’s federal software infrastructure.",
+  "title": "National Design Studio and Cognition Launch the American Forge Residency",
+  "words": 172
+ },
+ "https://cognition.com/blog/aws-sca": {
+  "date": "2026-09-15",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Cognition and AWS have entered a multi-year Strategic Collaboration Agreement to help enterprises deploy autonomous engineers in production, move legacy…",
+  "title": "Cognition and AWS team up to help ambitious teams ship more, faster",
+  "words": 711
+ },
+ "https://cognition.com/blog/building-in-london": {
+  "date": "2026-10-22",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "With our UK team expanding by more than 200% in six months, we’ve opened a new office at The Gilbert in Finsbury Square and brought in senior leaders to…",
+  "title": "Building in London",
+  "words": 564
+ },
+ "https://cognition.com/blog/cognition-at-78b": {
+  "date": "2026-12-03",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.",
+  "title": "Cognition at $78B: Building and Securing the World’s Software",
+  "words": 384
+ },
+ "https://cognition.com/blog/corridor-joining-cognition": {
+  "date": "2026-10-28",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Corridor is joining Cognition, where we’ll be taking Devin Security to the next level.",
+  "title": "Corridor is Joining Cognition",
+  "words": 280
+ },
+ "https://cognition.com/blog/devin-comes-to-sao-paulo": {
+  "date": "2026-09-22",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Cognition is expanding into Latin America, starting in São Paulo, building on years of work with the region’s largest banks, consumer leaders, and…",
+  "title": "Building the Future of Software Engineering in Latin America",
+  "words": 504
+ },
+ "https://cognition.com/blog/devin-security": {
+  "date": "2026-10-26",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "A major upgrade to Devin Security, with deep scans powered by frontier cyber models, and hundreds of millions of dollars in Devin credits to help…",
+  "title": "Devin Security: Find and fix your most dangerous vulnerabilities",
+  "words": 943
+ },
+ "https://cognition.com/blog/local-fusion": {
+  "date": "2026-09-11",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Fusion is the most efficient frontier harness for Opus, Fable and Astra, up to 39% more efficient compared to other model harnesses across major coding…",
+  "title": "Introducing Fusion in Devin Desktop & CLI",
+  "words": 1232
+ },
+ "https://cognition.com/blog/practical-guide-to-security-november-2026": {
+  "date": "2026-11-03",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "The security best practices we’ve known about for years still work. Here’s a recap of recent incidents and a practical guide you can use to step up your…",
+  "title": "A Practical Guide to Security in November 2026",
+  "words": 1784
+ },
+ "https://cognition.com/blog/swe-2": {
+  "date": "2026-09-10",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Today we’re introducing SWE-2, our most advanced coding model yet. SWE-2 delivers highly competitive agentic coding performance across multiple effort…",
+  "title": "Introducing SWE-2: Pushing the Pareto Frontier",
+  "words": 3306
+ },
+ "https://cognition.com/blog/swe-2-1": {
+  "date": "2026-11-24",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "We’re releasing SWE-2.1, a major upgrade over SWE-2. Like its predecessor, it is trained with pure reinforcement learning on Kimi K3.",
+  "title": "Introducing SWE-2.1",
+  "words": 991
+ },
+ "https://cognition.com/blog/swe-2-flash": {
+  "date": "2026-11-04",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "We’re introducing SWE-2 Flash, a fully American coding model that sets a new bar for intelligence at low cost and high speed.",
+  "title": "Introducing SWE-2 Flash",
+  "words": 689
+ },
+ "https://cognition.com/blog/welcoming-dioxus": {
+  "date": "2026-09-10",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Jonathan Kelley and the Dioxus team are joining Cognition. We will continue supporting Dioxus, Blitz, Taffy, and Subsecond while increasing investment in…",
+  "title": "Welcoming Dioxus to Cognition",
+  "words": 158
+ },
+ "https://cognition.com/blog/zellic-joining-cognition": {
+  "date": "2026-12-16",
+  "seen": "2026-12-24",
+  "source": "Cognition",
+  "summary": "Cognition is acquiring Zellic and V12, bringing the world’s best competitive hackers and autonomous vulnerability research to Devin Security.",
+  "title": "Cognition is acquiring Zellic and V12",
+  "words": 388
+ },
+ "https://cursor.com/blog/agent-sdk": {
+  "date": "2026-10-20",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "The Agent SDK is the framework we use to build our own managed agents like Bugbot, Security Reviewer, and Rollouts. Define agents in code and deploy them with one command.",
+  "title": "Introducing the Agent SDK",
+  "words": 758
+ },
+ "https://cursor.com/blog/basis": {
+  "date": "2026-09-04",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Basis was built on Cursor from day one. Its accounting agents complete partnership tax returns up to 6x faster, and are trusted by 40% of the top 25 accounting firms.",
+  "title": "How Basis builds long-horizon accounting agents with Cursor",
+  "words": 1132
+ },
+ "https://cursor.com/blog/claude-code-extension-security-notice": {
+  "date": "2026-10-29",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Today we identified a security incident involving a specific extension in the Cursor VS Code Extension Marketplace: Anthropic.claude-code version 2.1.312 and 2.1.313 for Windows and MacOS.",
+  "title": "Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace",
+  "words": 985
+ },
+ "https://cursor.com/blog/firetiger": {
+  "date": "2026-08-13",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Firetiger builds agents that work on software once it reaches production. They're joining Cursor to close the loop from writing code to running it.",
+  "title": "Firetiger joins Cursor",
+  "words": 260
+ },
+ "https://cursor.com/blog/git-at-any-scale": {
+  "date": "2026-08-18",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "",
+  "title": "Git at any scale",
+  "words": 5134
+ },
+ "https://cursor.com/blog/grab": {
+  "date": "2026-09-15",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "At Grab, Cursor became something the rest of the company could build with, not just engineering teams.",
+  "title": "How Grab put Cursor in the hands of Design, Ops, and Engineering",
+  "words": 851
+ },
+ "https://cursor.com/blog/improved-token-efficiency": {
+  "date": "2026-09-23",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Changes across Cursor's agent harness reduced token costs for users by 7% without reducing agent quality.",
+  "title": "Improved token efficiency for longer agent runs",
+  "words": 1221
+ },
+ "https://cursor.com/blog/joining-spacex": {
+  "date": "2026-08-14",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Cursor has officially been acquired by SpaceX.",
+  "title": "Cursor is now a part of SpaceX",
+  "words": 205
+ },
+ "https://cursor.com/blog/navan": {
+  "date": "2026-10-16",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Navan's latest migration touched 8 applications and 15 libraries and finished in about a week, without freezing development.",
+  "title": "Navan cuts a month-long migration down to a week, without freezing the codebase",
+  "words": 855
+ },
+ "https://cursor.com/blog/projects": {
+  "date": "2026-09-10",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Projects lets you take on larger bodies of work with a coordinator that maintains context, delegates to subagents, and runs recurring work.",
+  "title": "Introducing Projects",
+  "words": 779
+ },
+ "https://cursor.com/blog/projects-multiplayer": {
+  "date": "2026-11-10",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Invite your teammates into a Project, and you can plan, build and ship together, alongside all of your agents.",
+  "title": "Cursor Projects is now multiplayer",
+  "words": 525
+ },
+ "https://cursor.com/blog/rollouts-and-security-reviewer": {
+  "date": "2026-09-23",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Today we're releasing software development bots that help you get safe, reliable code into production faster.",
+  "title": "Bots for the last mile: Rollouts, Security Review",
+  "words": 530
+ },
+ "https://cursor.com/blog/security-incident-update": {
+  "date": "2026-11-13",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "After an extensive investigation over the past two weeks, we want to share more context on the attack and the related impact.",
+  "title": "An update on our recent security incident",
+  "words": 1092
+ },
+ "https://cursor.com/blog/self-driving-codebases": {
+  "date": "2026-02-05",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "We're making a part of our multi-agent research harness available to try today in preview.",
+  "title": "Towards self-driving codebases",
+  "words": 3243
+ },
+ "https://cursor.com/blog/self-hosted-machines": {
+  "date": "2026-09-02",
+  "seen": "2026-12-24",
+  "source": "Cursor",
+  "summary": "Cursor cloud agents can now execute on pools of Self-Hosted Machines you manage.",
+  "title": "Run cloud agents on machines you manage",
+  "words": 1087
+ },
+ "https://developers.openai.com/blog/bringing-my-led-display-to-life": {
+  "date": "2026-09-23",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How I used Codex, GPT-Live-1, and a Raspberry Pi to turn an LED display into a voice-controlled assistant.",
+  "title": "Bringing my LED display to life with GPT-Live-1 and Codex",
+  "words": 1523
+ },
+ "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic": {
+  "date": "2026-11-09",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Using the ModRetro Chromatic plugin for Codex, you can build any game you can imagine and play it on a ModRetro Chromatic.",
+  "title": "Building a retro handheld game with Codex and ModRetro Chromatic",
+  "words": 1056
+ },
+ "https://developers.openai.com/blog/building-afterlight-with-astra": {
+  "date": "2026-12-13",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
+  "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+  "words": 3298
+ },
+ "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security": {
+  "date": "2026-11-23",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
+  "title": "Building security review into your SDLC with Codex Security",
+  "words": 4268
+ },
+ "https://developers.openai.com/blog/designing-failover-across-openai-model-providers": {
+  "date": "2026-10-14",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Why direct OpenAI access matters for previews and critical workloads.",
+  "title": "Designing failover across OpenAI model providers",
+  "words": 2432
+ },
+ "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": {
+  "date": "2026-12-11",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+  "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+  "words": 1792
+ },
+ "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast": {
+  "date": "2026-11-20",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How I use Ultrafast in Codex to try small UI changes, give feedback, and stay in the zone, and where I’d try it in the API.",
+  "title": "How I stay in the flow with Ultrafast",
+  "words": 1127
+ },
+ "https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family": {
+  "date": "2026-10-14",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How OpenAI’s Core Experimentation team uses Codex to remove unused code, clean up stale experiments, and improve CI.",
+  "title": "Maintaining software with the GPT-6 family",
+  "words": 1410
+ },
+ "https://developers.openai.com/blog/production-monitoring-with-codex": {
+  "date": "2026-11-24",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Investigate production failures with Codex using telemetry, deployment history, and code.",
+  "title": "Production monitoring with Codex",
+  "words": 792
+ },
+ "https://developers.openai.com/blog/prompting-multilingual-voice-agents": {
+  "date": "2026-11-19",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Design a regional voice, test pronunciation and local conventions, and customize prompts for multilingual voice agents.",
+  "title": "Prompting GPT-Live for languages and regional accents",
+  "words": 1992
+ },
+ "https://developers.openai.com/blog/pushing-voice-agents-further": {
+  "date": "2026-11-10",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "A startup showcase on how teams delegate work, prompt for voice, and evaluate what happens in real conversations.",
+  "title": "Pushing voice agents further: inside four GPT-Live builds",
+  "words": 4872
+ },
+ "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra": {
+  "date": "2026-09-11",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Revisit skill descriptions, AGENTS.md, and task prompts to avoid bloated context.",
+  "title": "Rethinking skills and prompts for GPT-6 Astra",
+  "words": 973
+ },
+ "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai": {
+  "date": "2026-11-12",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How OpenAI combines trusted control-plane services, Codex sandboxing, auto-review, agent identity, and observability to run persistent agents.",
+  "title": "Securing persistent agents like OpenClaw at OpenAI",
+  "words": 1357
+ },
+ "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents": {
+  "date": "2026-11-20",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "How to build agents that consider time constraints and keep working while waiting for user input",
+  "title": "Time awareness and async input for personal agents",
+  "words": 13009
+ },
+ "https://developers.openai.com/blog/webmcp-with-dots": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "OpenAI Developers",
+  "summary": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
+  "title": "Web-based agent collaboration with dots",
+  "words": 1084
+ },
+ "https://modal.com/blog/any-image-any-gpu": {
+  "date": "2026-12-10",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Deploy any OCI container image as a Modal Server, on any GPU, with a single CLI command and no Modal SDK in the container.",
+  "title": "Any Image, Any GPU, One Command",
+  "words": 693
+ },
+ "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "sent": "2026-12-24",
+  "source": "Modal",
+  "summary": "We're making Role-Based Access Control (RBAC), Audit Logs, Single Sign-On (SSO), and System for Cross-Domain Identity Management (SCIM) available to Modal users.",
+  "title": "Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces",
+  "words": 557
+ },
+ "https://modal.com/blog/introducing-cyber-defense-program": {
+  "date": "2026-12-02",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "We're offering support to teams working to secure their systems with open-weights models.",
+  "title": "Introducing the Modal Cyber Defense Program",
+  "words": 1031
+ },
+ "https://modal.com/blog/introducing-training-api": {
+  "date": "2026-10-22",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Spindle is an open-source API for training and fine-tuning open models â deploy a server with a single command and run any Tinker-compatible training code against it.",
+  "title": "Introducing our Training API",
+  "words": 1449
+ },
+ "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Modal-Bench is an open-source benchmark that measures how well AI coding agents build, deploy, and operate production cloud workloads on Modal.",
+  "title": "Modal-Bench: measuring coding agent performance on production cloud workloads",
+  "words": 1320
+ },
+ "https://modal.com/blog/modal-for-life-sciences-grant-program": {
+  "date": "2026-12-15",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Frontier science deserves frontier infrastructure.",
+  "title": "Introducing the Modal for Life Sciences Grant Program",
+  "words": 862
+ },
+ "https://modal.com/blog/modal-gvisor-maintainer": {
+  "date": "2026-11-11",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Modal runs upwards of 40 million gVisor containers every day. Here's why we bet on it, what we've built into it, and where we want to take it next.",
+  "title": "Modal becomes a gVisor maintainer",
+  "words": 2044
+ },
+ "https://modal.com/blog/reprogramming-rubin": {
+  "date": "2026-12-08",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Rubin is here. Read what we learned optimizing LLM inference on it.",
+  "title": "Reprogramming kernels for Rubin",
+  "words": 3848
+ },
+ "https://modal.com/blog/sandbox-bursting": {
+  "date": "2026-11-12",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Why you're paying for capacity you aren't using, and how to pay only for what you use.",
+  "title": "Sandbox resourcing: burst, don't reserve",
+  "words": 1265
+ },
+ "https://modal.com/blog/scaling-intelligence": {
+  "date": "2026-11-13",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "",
+  "title": "Scaling Intelligence: A landmark commission and exhibition",
+  "words": 1244
+ },
+ "https://modal.com/blog/scaling-intelligence-asya": {
+  "date": "2026-11-18",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "",
+  "title": "Building new research tools for Maya epigraphy on Modal",
+  "words": 1410
+ },
+ "https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes-in-seconds": {
+  "date": "2026-07-16",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "How (and why) we built a scheduling system that can scale to 1 million concurrent sandboxes (per workspace) in seconds.",
+  "title": "Scaling to 1 million concurrent sandboxes in seconds",
+  "words": 1725
+ },
+ "https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents": {
+  "date": "2026-12-11",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "We built an internal AI red-teaming harness to stress-test Modal. More than 1,000 runs in, hereâs what we've found and what we've learned.",
+  "title": "The Best Defense is a Good Offense: Red Teaming Modal with AI Agents",
+  "words": 1951
+ },
+ "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness": {
+  "date": "2026-12-16",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.",
+  "title": "How agent harnesses reduce political censorship in open-weight models",
+  "words": 4885
+ },
+ "https://modal.com/blog/windows-sandboxes-available-beta": {
+  "date": "2026-12-14",
+  "seen": "2026-12-24",
+  "source": "Modal",
+  "summary": "Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. Theyâre now available to anyone in public Beta.",
+  "title": "Windows Sandboxes: a window into the software that powers the world",
+  "words": 866
+ },
+ "https://openai.com/index/building-chatgpt-ad-stack": {
+  "date": "2026-10-21",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
+  "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+  "words": 2904
+ },
+ "https://openai.com/index/building-codex-windows-sandbox": {
+  "date": "2026-05-13",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and network limits.",
+  "title": "Building a safe, effective sandbox to enable Codex on Windows",
+  "words": 3351
+ },
+ "https://openai.com/index/building-self-improving-tax-agents-with-codex": {
+  "date": "2026-05-27",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "See how OpenAI, Thrive, and Crete built a self-improving tax agent with Codex, automating filings, improving accuracy, and accelerating workflows.",
+  "title": "Building self-improving tax agents with Codex",
+  "words": 2171
+ },
+ "https://openai.com/index/continuous-voice-interaction-with-gpt-live": {
+  "date": "2026-08-03",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.",
+  "title": "How we built a realtime system for responsive voice AI in six months",
+  "words": 2672
+ },
+ "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug": {
+  "date": "2026-06-30",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.",
+  "title": "Core dump epidemiology: fixing an 18-year-old bug",
+  "words": 3609
+ },
+ "https://openai.com/index/delivering-low-latency-voice-ai-at-scale": {
+  "date": "2026-05-04",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "How OpenAI rebuilt its WebRTC stack to power real-time Voice AI with low latency, global scale, and seamless conversational turn-taking.",
+  "title": "How OpenAI delivers low-latency voice AI at scale",
+  "words": 2622
+ },
+ "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency": {
+  "date": "2026-07-29",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "GPT-5.6 improves AI efficiency across models, inference, and agentic workflows, helping deliver more useful intelligence per dollar.",
+  "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
+  "words": 1524
+ },
+ "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
+  "date": "2026-11-19",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+  "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+  "words": 3117
+ },
+ "https://openai.com/index/how-we-built-intelligent-ui": {
+  "date": "2026-12-18",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "words": 2737
+ },
+ "https://openai.com/index/inside-the-codex-sandbox": {
+  "date": "2026-11-18",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
+  "title": "Inside the Codex sandbox",
+  "words": 4358
+ },
+ "https://openai.com/index/jalapeno-first-results": {
+  "date": "2026-08-25",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Jalapeño is a custom inference chip from OpenAI that delivers faster, more power-efficient AI inference, with higher throughput and lower latency for modern models.",
+  "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+  "words": 1523
+ },
+ "https://openai.com/index/mrc-supercomputer-networking": {
+  "date": "2026-05-05",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "OpenAI introduces MRC (Multipath Reliable Connection), a new supercomputer networking protocol released via OCP to improve resilience and performance in large-scale AI training clusters.",
+  "title": "Supercomputer networking to accelerate large scale AI training",
+  "words": 2288
+ },
+ "https://openai.com/index/scaling-git-at-openai": {
+  "date": "2026-11-02",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+  "title": "Scaling Git at OpenAI",
+  "words": 4793
+ },
+ "https://openai.com/index/scaling-storage-one-billion-users-part-one": {
+  "date": "2026-09-11",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+  "words": 2931
+ },
+ "https://openai.com/index/scaling-storage-one-billion-users-part-two": {
+  "date": "2026-10-23",
+  "seen": "2026-12-24",
+  "source": "OpenAI",
+  "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "words": 3690
+ },
+ "https://replit.com/blog/anyone-can-bring-ideas-to-company-codebase": {
+  "date": "2026-10-27",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Use Replit Cloud Agents to turn an idea into a tested pull request in GitHub or a merge request in GitLab. Your engineers decide what ships.",
+  "title": "Introducing Cloud Agents to accelerate software development",
+  "words": 1100
+ },
+ "https://replit.com/blog/architecture-behind-secure-agent-work": {
+  "date": "2026-10-28",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Last week’s security disclosures offered a glimpse of the challenges ahead. Critical flaws surfaced across software that much of the internet depends on. AI agents are making vulnerabilities faster and easier to find, while the time from discovery to exploitation continues to shrink. Companies increasingly need agents both to defend against threats and to transform how work gets done. As agents ta",
+  "title": "Replit’s Architecture Behind Secure Agent Work",
+  "words": 2044
+ },
+ "https://replit.com/blog/bring-your-own-cloud": {
+  "date": "2026-10-16",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Enterprise teams want to build apps connected to their company’s systems and data. But strict security requirements often mean development and production must stay within the isolation and control of their own cloud. Replit has steadily expanded its governance and isolation posture with many governance tools, separate development and production databases and a single-tenant Replit offering for ent",
+  "title": "Bring Your Own Cloud to Replit",
+  "words": 1221
+ },
+ "https://replit.com/blog/build-where-your-business-works-replit-at-microsoft-ignite": {
+  "date": "2026-11-18",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of them the ability to turn that knowledge into working software, shortening the distance between identifying a problem and solving it. Making that possible across a company means connecting AI to the data, tools, and systems people already use. In T",
+  "title": "Build where your business works: Replit at",
+  "words": 951
+ },
+ "https://replit.com/blog/build-with-private-data-using-tunnels": {
+  "date": "2026-11-20",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "A self-driving company needs agents that can investigate issues, prepare reports and build with company data. When that data sits on a private network, teams shouldn’t have to choose between keeping it secure and putting it to work. Replit’s enterprise controls include governance tools, separate development and production databases, and single-tenant infrastructure. Bring Your Own Cloud adds optio",
+  "title": "Securely connect Replit to your private network",
+  "words": 438
+ },
+ "https://replit.com/blog/cloud-agents-code-review": {
+  "date": "2026-12-16",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Replit Cloud Agents can now review GitHub pull requests, including those written outside Replit. Your engineers decide what ships.",
+  "title": "Replit Cloud Agents can now review pull requests",
+  "words": 661
+ },
+ "https://replit.com/blog/encryption-y2k-moment": {
+  "date": "2026-12-05",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time. Encryption has had an analogous version since the mid-1990s: Y2Q, the date at which quantum computers are able to break the asymmetric encryption that protects most of the internet. That’s the encryption that keeps",
+  "title": "Encryption just had its Y2K moment. And Replit is",
+  "words": 435
+ },
+ "https://replit.com/blog/introducing-replit-missions": {
+  "date": "2026-11-17",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Today, we’re launching Replit Missions to help your teams take on the complex work they haven't had time or capacity for: winning more enterprise customers, improving product performance, or replacing legacy software. You define the outcome, and Replit coordinates a swarm of agents to plan, build, test, and iterate toward it within the budget and boundaries you set. At Replit, we wanted to explore",
+  "title": "Introducing Replit Missions",
+  "words": 1567
+ },
+ "https://replit.com/blog/introducing-replit-solutions-partners": {
+  "date": "2026-10-13",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "When anyone in an organization can put AI to work on the problems they know best, the way the organization operates starts to change. Designers turn ideas into working software that engineers can review and build on. HR builds its own onboarding tools. Finance replaces messy spreadsheets with live, custom dashboards. Support teams use agents to investigate issues and resolve tickets faster. The op",
+  "title": "Introducing Replit Solutions Partners",
+  "words": 840
+ },
+ "https://replit.com/blog/openai-daybreak-early-access": {
+  "date": "2026-12-17",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Replit uses OpenAI models through OpenAI Daybreak Trusted Access for security scanning in Replit Cloud Agents. Your team gets findings backed by evidence.",
+  "title": "OpenAI Daybreak Trusted Access on Replit",
+  "words": 1214
+ },
+ "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "sent": "2026-12-24",
+  "source": "Replit",
+  "summary": "AI can now find and fix flaws at machine speed. Digital-twin wargaming can give America’s water systems and community banks back their home-field advantage.",
+  "title": "Home-Field Advantage in Cyber Defense",
+  "words": 1091
+ },
+ "https://replit.com/blog/replit-agent-ads-commerce": {
+  "date": "2026-11-12",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Today we’re giving Replit Agent two new jobs: buying supplies for your business with Link and Visa, and helping you reach customers with Google Ads. In September 2024, we launched Replit Agent, the first generally available coding agent that enabled anyone to build software by describing it in their own words. That opened the door to a new class of founders: people whose ideas had been held back b",
+  "title": "Replit Agent can now buy for your business and",
+  "words": 992
+ },
+ "https://replit.com/blog/replit-monitoring-agent": {
+  "date": "2026-10-22",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Anyone who has published an app knows that dreaded message from a user: “Doesn’t work for me”. At a large company, an on-call engineer gets paged, investigates the problem, and works to get the app running again. For most creators and small teams, that responsibility falls to the same person building the product, supporting customers, and trying to grow the business. Today, we’re changing that. Re",
+  "title": "Replit Monitoring Agent: Your very own software",
+  "words": 599
+ },
+ "https://replit.com/blog/rise-of-self-driving-company": {
+  "date": "2026-10-26",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "Replit shares its vision for the self-driving company, where people set direction and AI agents execute work, changing how companies operate.",
+  "title": "The Rise of the Self-Driving Company",
+  "words": 1048
+ },
+ "https://replit.com/blog/security-vulnerabilities-across-the-internet": {
+  "date": "2026-10-23",
+  "seen": "2026-12-24",
+  "source": "Replit",
+  "summary": "The vulnerabilities disclosed this week affect software that much of the internet depends on. They create real risks for businesses and more work for the teams responsible for keeping their applications secure. As AI makes more vulnerabilities easy to find, those teams will face more pressure to respond. At Replit, the security of our customers and the software and businesses they are building is ",
+  "title": "Security vulnerabilities across the internet: How",
+  "words": 741
+ },
+ "https://sourcegraph.com/blog/14-cves-an-hour": {
+  "date": "2026-12-18",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Over 118,000 CVEs dropped in 2026. Ben Pepper shows how Deep Search and Agentic Batch Changes take a team from CVE alert to patched PRs across every affected repo.",
+  "title": "14 CVEs an hour, every hour, all year!",
+  "words": 1064
+ },
+ "https://sourcegraph.com/blog/big-code-report-2026": {
+  "date": "2026-11-16",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Sourcegraph's 2026 Big Code report surveyed 1,028 people responsible for software development on how teams understand, review and change large codebases as AI writes more of the code.",
+  "title": "AI writes the code. Engineers still have to understand it.",
+  "words": 1053
+ },
+ "https://sourcegraph.com/blog/credit-pricing-update": {
+  "date": "2026-11-19",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Sourcegraph is lowering credit costs: Deep Search drops to 50 credits, Code Finder via MCP to 3 credits, and Smart Hovers become free, starting November 19.",
+  "title": "Weâre lowering credit costs: The same credits get you 40% more Deep Search and 3.5X as many Code Finder calls",
+  "words": 345
+ },
+ "https://sourcegraph.com/blog/dotnet-framework-aspnet-cve-2026-142748-find-affected-apps": {
+  "date": "2026-12-08",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Patch affected hosts now, then use these searches to find first-party applications to check.",
+  "title": "NemesIIS (CVE-2026-142748): Which ASP.NET apps should you check first?",
+  "words": 750
+ },
+ "https://sourcegraph.com/blog/escape2shell-cve-2026-128988-find-php-shell-escaping": {
+  "date": "2026-12-17",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "PHP fixed a critical shell-escaping bypass in its December 2026 releases. Find older runtimes to upgrade and review request data passed to shell commands or mail() and mb_send_mail().",
+  "title": "Can shell-escaped PHP input run commands? Find CVE-2026-128988 in your code",
+  "words": 400
+ },
+ "https://sourcegraph.com/blog/find-and-migrate-rsa-across-your-codebase": {
+  "date": "2026-11-30",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "RSA is not broken. Find where your systems use it, identify the uses that need attention, and migrate them without breaking clients.",
+  "title": "Where is RSA hiding in your codebase? A guide to finding it and moving off it",
+  "words": 928
+ },
+ "https://sourcegraph.com/blog/java4shell-cve-2026-114938-find-vulnerable-jdk": {
+  "date": "2026-11-18",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Java4Shell only hits Java 17+ on AVX-512 x86 CPUs. Hereâs how to find every exposed JDK in your code and infrastructure, and ship the fix without breaking ARM.",
+  "title": "Java4Shell (CVE-2026-114938): how to find every vulnerable JDK across your repos and servers",
+  "words": 1612
+ },
+ "https://sourcegraph.com/blog/monorepo-code-search-ai-coding-agents": {
+  "date": "2026-11-17",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Monorepos put all your code in one place, but local tools, sparse checkouts, and AI coding agents only see a slice of it. Here is why large monorepos need code search and precise navigation.",
+  "title": "Why large monorepos need code search, especially with AI coding agents",
+  "words": 1738
+ },
+ "https://sourcegraph.com/blog/nextjs-cve-2025-29927-find-middleware-bypass": {
+  "date": "2026-12-17",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Next.js patched this middleware bypass in March 2025, and CISA added it to its exploited list on December 16, 2026. Find apps still on affected versions and routes that rely on middleware alone.",
+  "title": "CISA says this 2025 Next.js bypass is being exploited. Find CVE-2025-29927 in your code",
+  "words": 523
+ },
+ "https://sourcegraph.com/blog/nodejs-cve-2026-143945-find-node-26-apps": {
+  "date": "2026-12-17",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Every Node.js 26 release before 26.15.1 is affected by CVE-2026-143945, a critical JSON.parse() flaw. Find your Node 26 pins and upgrade.",
+  "title": "Does your app run Node.js 26? Find CVE-2026-143945 across your repos",
+  "words": 472
+ },
+ "https://sourcegraph.com/blog/ruby2shell-cve-2026-132825-find-vulnerable-ruby": {
+  "date": "2026-11-20",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Researchers report that default Rails and classic Sinatra apps reach Ruby2Shell (CVE-2026-132825) without authentication. Find affected Ruby runtimes in your code and upgrade to 3.3.14, 3.4.13, or 4.0.10.",
+  "title": "Ruby2Shell (CVE-2026-132825): find vulnerable Ruby across your repos",
+  "words": 848
+ },
+ "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence": {
+  "date": "2026-11-09",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Sourcegraph Cody reaches end of life on January 31, 2027. Here is why, what Sourcegraph is building next for developers and coding agents, and how Cody customers can plan their transition.",
+  "title": "Sunsetting Sourcegraph Cody and building the future of code intelligence",
+  "words": 940
+ },
+ "https://sourcegraph.com/blog/vite-cve-2026-140097-find-exposed-dev-servers": {
+  "date": "2026-12-13",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "Exposed Vite dev servers are being exploited. Patch them now, then use Sourcegraph to find old Vite versions and network-facing dev servers in your repos.",
+  "title": "Is your Vite dev server exposed? Find CVE-2026-140097 risk in your code",
+  "words": 298
+ },
+ "https://sourcegraph.com/blog/what-we-learned-building-a-pr-approval-bot": {
+  "date": "2026-11-10",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "As agents help us produce more code, review becomes more of a bottleneck. We built a bot to reduce approval chasing and make review expectations explicit.",
+  "title": "Keeping code moving with clearer review expectations",
+  "words": 819
+ },
+ "https://sourcegraph.com/blog/your-mcp-server-has-a-user-experience": {
+  "date": "2026-12-03",
+  "seen": "2026-12-24",
+  "source": "Sourcegraph",
+  "summary": "What questions, unfinished work, and stopping an agent taught us about building MCP tools that people can delegate to.",
+  "title": "Your MCP server has a user experience",
+  "words": 935
+ },
+ "https://vercel.com/blog/how-we-built-vercel-racing-club": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "sent": "2026-12-24",
+  "source": "Vercel",
+  "summary": "How we built Vercel Racing Club, a game where models train drivers and race against each other, or you. It runs end-to-end on Vercel, using Vercel Sandbox, Vercel Workflows, AI Gateway, and more.",
+  "title": "How we built Vercel Racing Club",
+  "words": 1851
+ },
+ "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Vercel AI Gateway batch processing is now in beta with zero payload storage and drop-in support for AI SDK, Anthropic Messages, and OpenAI Batch APIs.",
+  "title": "Batch processing now available in beta on AI Gateway",
+  "words": 453
+ },
+ "https://vercel.com/changelog/botid-checks-now-include-reason-categories": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Priority projects can now see why Vercel BotID classified a request, with reason categories in Logs, the Firewall dashboard, and the checkBotId() response.",
+  "title": "BotID checks now include reason categories",
+  "words": 183
+ },
+ "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Use vercel httpstat with curl to see how long it takes to connect to your deployment, receive the first byte, and download the response.",
+  "title": "Debug request latency with vercel httpstat",
+  "words": 138
+ },
+ "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "MCP Observability now shows response sizes for each tool and method, so you can find the responses that use the most of an agent's context window.",
+  "title": "MCP Observability now shows response sizes",
+  "words": 246
+ },
+ "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains": {
+  "date": "2026-12-24",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Pro and Enterprise teams can now check live delivery status in Vercel Drains and review up to seven days of data on delivery volume and failures.",
+  "title": "Monitor delivery health for Vercel Drains",
+  "words": 184
+ },
+ "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Generate video with ByteDance's Seedance 2.6 Flash through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces.",
+  "title": "Seedance 2.6 Flash now available on AI Gateway",
+  "words": 321
+ },
+ "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "After December 22, there will be changes to included Vercel Agent Investigations for new teams with Observability Plus.",
+  "title": "Updates to Vercel Agent Investigations in Observability Plus",
+  "words": 97
+ },
+ "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Run Vercel CI on Grok (formerly Cursor) Origin repositories and see check results on Origin commits and pull requests.",
+  "title": "Vercel CI now supports Grok Origin repositories",
+  "words": 60
+ },
+ "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Vercel CI tasks can now authenticate to AWS, Google Cloud, and Azure with OIDC, using short-lived tokens instead of long-lived secrets stored as environment variables.",
+  "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+  "words": 142
+ },
+ "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Run Vercel Daemons in custom environments like staging or QA. Set scaling overrides for each environment without affecting production.",
+  "title": "Vercel Daemons now run in custom environments",
+  "words": 157
+ },
+ "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Read and write files in Vercel Drives without starting a sandbox. Use the REST API, JavaScript and Python SDKs, or Vercel CLI.",
+  "title": "Vercel Drives are now accessible without a Sandbox",
+  "words": 226
+ },
+ "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Vercel Sandbox now waits for the session to stop and release its attached resources before completing a delete request. No code changes or upgrades needed.",
+  "title": "Vercel Sandbox deletion now waits for shutdown",
+  "words": 112
+ },
+ "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Vercel Schedules now supports the Container Runtime. Run jobs written in any language on a cron schedule without setting up an HTTP server.",
+  "title": "Vercel Schedules now supports the Container Runtime",
+  "words": 157
+ },
+ "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "Vercel",
+  "summary": "Vercel Web Analytics Plus and Enterprise customers can now record up to 64 properties per custom event, with up to 4 KB of custom data per event.",
+  "title": "Web Analytics custom events now support up to 64 properties",
+  "words": 135
+ },
+ "https://www.anthropic.com/research/AI-resistant-technical-evaluations": {
+  "date": "2026-01-21",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
+  "title": "Designing AI resistant technical evaluations",
+  "words": 2643
+ },
+ "https://www.anthropic.com/research/april-23-postmortem": {
+  "date": "2026-04-23",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened, what we fixed, and what we're changing.",
+  "title": "An update on Claude Code quality reports",
+  "words": 1694
+ },
+ "https://www.anthropic.com/research/building-c-compiler": {
+  "date": "2026-02-05",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "How a team of 16 parallel Claude agents wrote a Rust-based C compiler from scratch, capable of compiling the Linux kernel, and what it taught us.",
+  "title": "Building a C compiler with parallel Claudes",
+  "words": 2386
+ },
+ "https://www.anthropic.com/research/building-strong-safety-evaluations": {
+  "date": "2026-11-13",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+  "title": "Building strong safety evaluations",
+  "words": 4499
+ },
+ "https://www.anthropic.com/research/claude-code-auto-mode": {
+  "date": "2026-03-25",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.",
+  "title": "How we built Claude Code auto mode",
+  "words": 3271
+ },
+ "https://www.anthropic.com/research/components-of-agent-memory": {
+  "date": "2026-11-06",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+  "title": "The components of agent memory",
+  "words": 3614
+ },
+ "https://www.anthropic.com/research/demystifying-evals-for-ai-agents": {
+  "date": "2026-01-09",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Guidance on designing more rigorous, useful evals for AI agents across a range of architectures and real-world deployment use cases.",
+  "title": "Demystifying evals for AI agents",
+  "words": 5068
+ },
+ "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents": {
+  "date": "2025-11-26",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "How an initializer agent and an incremental coding agent help the Claude Agent SDK make steady progress across many context windows.",
+  "title": "Effective harnesses for long-running agents",
+  "words": 1604
+ },
+ "https://www.anthropic.com/research/eval-awareness-browsecomp": {
+  "date": "2026-03-06",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Evaluating Claude Opus 4.6 on BrowseComp, we found cases where the model recognized the test and decrypted its answers, raising eval integrity questions.",
+  "title": "Eval awareness in Opus 4.6 on BrowseComp",
+  "words": 1994
+ },
+ "https://www.anthropic.com/research/harness-design-long-running-apps": {
+  "date": "2026-03-24",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "title": "Harness design for long-running apps",
+  "words": 4515
+ },
+ "https://www.anthropic.com/research/how-we-contain-claude": {
+  "date": "2026-05-25",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "As agents grow more capable, so does their potential blast radius. Here's what we learned building containment for claude.ai, Claude Code, and Cowork.",
+  "title": "How we contain Claude across products",
+  "words": 3886
+ },
+ "https://www.anthropic.com/research/infrastructure-noise": {
+  "date": "2026-02-05",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Agentic coding benchmarks are treated as precise measures of model capability, but infrastructure configuration alone can meaningfully shift scores.",
+  "title": "Infrastructure noise in agentic coding evals",
+  "words": 1735
+ },
+ "https://www.anthropic.com/research/managed-agents": {
+  "date": "2026-04-08",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "Harnesses encode assumptions that go stale as models improve. See how Managed Agents is built around interfaces that stay stable as harnesses change.",
+  "title": "Scaling Managed Agents with stable interfaces",
+  "words": 2017
+ },
+ "https://www.anthropic.com/research/migrating-api-to-rust": {
+  "date": "2026-11-25",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+  "title": "Migrating our Messages API to Rust",
+  "words": 3932
+ },
+ "https://www.anthropic.com/research/redesigning-source-control": {
+  "date": "2026-10-13",
+  "seen": "2026-12-24",
+  "source": "Anthropic Engineering",
+  "summary": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
+  "title": "Redesigning source control at Anthropic",
+  "words": 3601
+ },
+ "https://www.langchain.com/blog/building-a-cli-for-coding-agents": {
+  "date": "2026-12-18",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
+  "title": "Building a CLI for coding agents",
+  "words": 1655
+ },
+ "https://www.langchain.com/blog/building-persistent-agents": {
+  "date": "2026-12-08",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+  "title": "Building Persistent Agents",
+  "words": 8237
+ },
+ "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+  "title": "Everything You Need to Take an Agent to Production",
+  "words": 2496
+ },
+ "https://www.langchain.com/blog/how-current-models-misbehave": {
+  "date": "2026-12-23",
+  "seen": "2026-12-24",
+  "sent": "2026-12-24",
+  "source": "LangChain",
+  "summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+  "title": "How current models misbehave",
+  "words": 5296
+ },
+ "https://www.langchain.com/blog/how-to-build-a-company-coding-agent": {
+  "date": "2026-12-22",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+  "title": "How to Build a Company Coding Agent with LangSmith",
+  "words": 2965
+ },
+ "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories": {
+  "date": "2026-12-16",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+  "title": "How we built raven-1 to evaluate million-token agent trajectories",
+  "words": 2435
+ },
+ "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent": {
+  "date": "2026-12-14",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
+  "title": "How we rebuilt LangSmith Chat into a persistent agent",
+  "words": 2938
+ },
+ "https://www.langchain.com/blog/knowledge-factory": {
+  "date": "2026-11-21",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
+  "title": "How to build a knowledge factory for AI agents",
+  "words": 1413
+ },
+ "https://www.langchain.com/blog/langsmith-managed-agents": {
+  "date": "2026-12-10",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+  "title": "Build persistent agents with LangSmith Managed Agents",
+  "words": 1180
+ },
+ "https://www.langchain.com/blog/machine-learning-eval-scores": {
+  "date": "2026-12-21",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+  "title": "What classic machine learning finds in your eval scores",
+  "words": 2161
+ },
+ "https://www.langchain.com/blog/patterns-for-building-persistent-agents": {
+  "date": "2026-12-19",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+  "title": "Patterns for building persistent agents",
+  "words": 3263
+ },
+ "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories": {
+  "date": "2026-12-16",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+  "title": "raven-1: a model for evaluating agent trajectories",
+  "words": 1178
+ },
+ "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models": {
+  "date": "2026-12-15",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
+  "title": "Protein binder design with Deep Agents and open-weight models",
+  "words": 975
+ },
+ "https://www.langchain.com/blog/second-frontier-of-intelligence": {
+  "date": "2026-12-12",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
+  "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+  "words": 1942
+ },
+ "https://www.langchain.com/blog/the-agent-lake": {
+  "date": "2026-11-25",
+  "seen": "2026-12-24",
+  "source": "LangChain",
+  "summary": "An agent lake holds every trace your agents produce. See how LangSmith finds high-signal traces at scale and turns them into fixes and fine-tuned models.",
+  "title": "The Agent Lake",
+  "words": 1551
+ }
+}
