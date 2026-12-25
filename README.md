@@ -26,6 +26,21 @@ After that it runs daily from 05:17 Brasília time. GitHub can start scheduled
 runs late or skip them, so there are backup times until 10:19. Only one issue
 is sent a day.
 
+## Starting it from Google
+
+GitHub's own schedule can skip days. A free Google Apps Script can start the
+journal instead, with GitHub's schedule as a backup.
+
+1. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new)
+   with access to only this repository and one permission, Actions: Read and write.
+2. Create a project at <https://script.google.com> and paste in
+   `google/start-journal.js`.
+3. Under Project Settings, add a script property named `GITHUB_TOKEN` holding
+   the token.
+4. In the editor, run `setup` once and approve the access it asks for.
+
+Google emails you if the script fails, for example when the token expires.
+
 ## Changing it
 
 - `sources.yml` holds the blogs, the number of articles and what you like to read.

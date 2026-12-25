@@ -15,6 +15,10 @@ on:
         description: Build only, do not send
         type: boolean
         default: false
+      once_a_day:
+        description: Do nothing if today's issue was already sent
+        type: boolean
+        default: false
   push:
     paths-ignore: ["data/**", "**.md"]
 
@@ -72,7 +76,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           pip install -q -r requirements.txt
-          python -m journal ${{ github.event_name == 'schedule' && '--once-a-day' || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
+          python -m journal ${{ (github.event_name == 'schedule' || inputs.once_a_day) && '--once-a-day' || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
 
       # The journal itself is never uploaded: it holds other people's articles.
       - name: Remember what was sent
