@@ -354,6 +354,7 @@
  "https://developers.openai.com/blog/webmcp-with-dots": {
   "date": "2026-12-21",
   "seen": "2026-12-24",
+  "sent": "2026-12-25",
   "source": "OpenAI Developers",
   "summary": "Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.",
   "title": "Web-based agent collaboration with dots",
@@ -395,6 +396,7 @@
  "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads": {
   "date": "2026-12-21",
   "seen": "2026-12-24",
+  "sent": "2026-12-25",
   "source": "Modal",
   "summary": "Modal-Bench is an open-source benchmark that measures how well AI coding agents build, deploy, and operate production cloud workloads on Modal.",
   "title": "Modal-Bench: measuring coding agent performance on production cloud workloads",
@@ -841,6 +843,14 @@
   "title": "Your MCP server has a user experience",
   "words": 935
  },
+ "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
+  "date": "2026-12-24",
+  "seen": "2026-12-25",
+  "source": "Vercel",
+  "summary": "How vgpu lets coding agents render and test WebGPU shaders in the browser and Node.js, and how their use of the library shaped its API and documentation.",
+  "title": "Building vgpu, a WebGPU library designed by and for agents",
+  "words": 1615
+ },
  "https://vercel.com/blog/how-we-built-vercel-racing-club": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
@@ -849,6 +859,15 @@
   "summary": "How we built Vercel Racing Club, a game where models train drivers and race against each other, or you. It runs end-to-end on Vercel, using Vercel Sandbox, Vercel Workflows, AI Gateway, and more.",
   "title": "How we built Vercel Racing Club",
   "words": 1851
+ },
+ "https://vercel.com/blog/nitro-v3-on-vercel": {
+  "date": "2026-12-24",
+  "seen": "2026-12-25",
+  "sent": "2026-12-25",
+  "source": "Vercel",
+  "summary": "Nitro v3 is stable, and already serving more than 500 million requests per day from Vercel's Workflow SDK backend.",
+  "title": "Nitro v3 on Vercel",
+  "words": 505
  },
  "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway": {
   "date": "2026-12-22",
@@ -873,6 +892,14 @@
   "summary": "Use vercel httpstat with curl to see how long it takes to connect to your deployment, receive the first byte, and download the response.",
   "title": "Debug request latency with vercel httpstat",
   "words": 138
+ },
+ "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass": {
+  "date": "2026-12-24",
+  "seen": "2026-12-25",
+  "source": "Vercel",
+  "summary": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR.",
+  "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+  "words": 169
  },
  "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes": {
   "date": "2026-12-23",
@@ -1110,6 +1137,7 @@
  "https://www.langchain.com/blog/how-current-models-misbehave": {
   "date": "2026-12-23",
   "seen": "2026-12-24",
+  "sent": "2026-12-25",
   "source": "LangChain",
   "summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
   "title": "How current models misbehave",
