@@ -25,6 +25,10 @@ def save_library(path: Path, library: dict) -> None:
     path.write_text(json.dumps(library, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
 
 
+def sent_on(library: dict, day: date) -> bool:
+    return any(entry.get("sent") == day.isoformat() for entry in library.values())
+
+
 def get(url: str) -> requests.Response:
     response = requests.get(url, headers=HEADERS, timeout=30)
     response.raise_for_status()

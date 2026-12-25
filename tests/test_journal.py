@@ -4,7 +4,8 @@ import http.server
 import io
 import threading
 import zipfile
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 import pytest
 from epubcheck import EpubCheck
@@ -12,6 +13,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 from journal import discover, epub, pick, send
+from journal import __main__ as main_module
 from journal.__main__ import launch
 from journal.extract import extract
 
@@ -129,6 +131,19 @@ def test_candidates_leave_out_sent_short_and_old():
         "old": good | {"date": "2025-01-01"}, "removed": good | {"source": "B"},
     }
     assert [c["url"] for c in discover.candidates(library, SETTINGS, {"A"}, TODAY)] == ["ok"]
+
+
+def test_scheduled_run_stops_after_the_day_is_sent(monkeypatch, tmp_path):
+    today = datetime.now(ZoneInfo("America/Sao_Paulo")).date().isoformat()
+    path = tmp_path / "library.json"
+    discover.save_library(path, {"u": {"sent": today}})
+    monkeypatch.setattr(main_module, "LIBRARY", path)
+    monkeypatch.setattr(main_module, "sync_playwright", lambda: pytest.fail("built a second issue"))
+    monkeypatch.setattr("sys.argv", ["journal", "--once-a-day"])
+    for name in send.SETTINGS:
+        monkeypatch.setenv(name, "x")
+    assert main_module.main() == 0
+    assert not discover.sent_on({"u": {"sent": "2020-01-01"}, "v": {}}, TODAY)
 
 
 def test_ranking_without_a_key_alternates_blogs(monkeypatch):

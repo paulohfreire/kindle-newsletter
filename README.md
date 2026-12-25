@@ -22,13 +22,14 @@ a Kindle. It runs on GitHub Actions, so no computer has to stay on.
 
 4. **Send the first issue.** Open Actions, choose Daily journal, then Run workflow.
 
-After that it runs daily at 05:17 Brasília time. GitHub often starts scheduled
-runs late, so expect the journal around 06:00.
+After that it runs daily from 05:17 Brasília time. GitHub can start scheduled
+runs late or skip them, so there are backup times until 10:19. Only one issue
+is sent a day.
 
 ## Changing it
 
 - `sources.yml` holds the blogs, the number of articles and what you like to read.
-- The `cron` line in `.github/workflows/daily.yml` sets the time, in UTC.
+- The `cron` lines in `.github/workflows/daily.yml` set the times, in UTC.
 - `data/library.json` remembers the posts found and which were sent, so nothing
   is sent twice. The workflow updates it.
 

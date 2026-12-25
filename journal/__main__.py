@@ -77,6 +77,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--dry-run", action="store_true", help="build only; send and record nothing")
     parser.add_argument("--articles", type=int, help="articles to include, whatever their length")
+    parser.add_argument("--once-a-day", action="store_true", help="stop if today's issue was sent")
     options = parser.parse_args()
     dry_run = options.dry_run
 
@@ -91,6 +92,9 @@ def main() -> int:
     today = datetime.now(ZoneInfo(settings["timezone"])).date()
 
     library = discover.load_library(LIBRARY)
+    if options.once_a_day and discover.sent_on(library, today):
+        print("Today's issue was already sent")
+        return 0
     with sync_playwright() as playwright:
         browser = launch(playwright)
         for problem in discover.update(library, sources, today, open_page(browser)):
