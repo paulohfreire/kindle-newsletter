@@ -549,6 +549,7 @@
  "https://openai.com/index/how-we-built-intelligent-ui": {
   "date": "2026-12-18",
   "seen": "2026-12-24",
+  "sent": "2026-12-26",
   "source": "OpenAI",
   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
   "title": "How we built Intelligent UI in ChatGPT",
@@ -726,6 +727,7 @@
  "https://sourcegraph.com/blog/14-cves-an-hour": {
   "date": "2026-12-18",
   "seen": "2026-12-24",
+  "sent": "2026-12-26",
   "source": "Sourcegraph",
   "summary": "Over 118,000 CVEs dropped in 2026. Ben Pepper shows how Deep Search and Agentic Batch Changes take a team from CVE alert to patched PRs across every affected repo.",
   "title": "14 CVEs an hour, every hour, all year!",
@@ -846,6 +848,7 @@
  "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
   "date": "2026-12-24",
   "seen": "2026-12-25",
+  "sent": "2026-12-26",
   "source": "Vercel",
   "summary": "How vgpu lets coding agents render and test WebGPU shaders in the browser and Node.js, and how their use of the library shaped its API and documentation.",
   "title": "Building vgpu, a WebGPU library designed by and for agents",
@@ -900,6 +903,14 @@
   "summary": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR.",
   "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
   "words": 169
+ },
+ "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway": {
+  "date": "2026-12-25",
+  "seen": "2026-12-26",
+  "source": "Vercel",
+  "summary": "Call Moonshot AI's Kimi K3.2 Flash through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
+  "title": "Kimi K3.2 Flash now available on AI Gateway",
+  "words": 269
  },
  "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes": {
   "date": "2026-12-23",
@@ -1146,6 +1157,7 @@
  "https://www.langchain.com/blog/how-to-build-a-company-coding-agent": {
   "date": "2026-12-22",
   "seen": "2026-12-24",
+  "sent": "2026-12-26",
   "source": "LangChain",
   "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
   "title": "How to Build a Company Coding Agent with LangSmith",
